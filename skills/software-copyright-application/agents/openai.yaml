@@ -1,0 +1,4 @@
+interface:
+  display_name: "软件著作权申请材料"
+  short_description: "依据代码仓库和模板编制并核验软件著作权登记申请所需材料"
+  default_prompt: "使用 $software-copyright-application 根据示例目录和项目仓库制作并核验软件著作权申请材料。"
