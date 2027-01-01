@@ -1,0 +1,4 @@
+interface:
+  display_name: "1Panel 生产环境自动化部署"
+  short_description: "自动分析复杂项目并基于 1Panel 完成容器编排、域名反代、HTTPS 证书、一键部署与运维文档交付"
+  default_prompt: "使用 $deploying-with-1panel 自动分析当前项目并部署到 1Panel 云服务器，配置一键部署并输出部署文档与凭据资料。"
